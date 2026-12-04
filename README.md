@@ -1,2 +1,2 @@
-<h1 align="center"> Agustin Ovejero  width="4%"> </h1>
+<h1 align="center"> Agustin Ovejero </h1>
 <br>
