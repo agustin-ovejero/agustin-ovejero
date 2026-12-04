@@ -18,9 +18,10 @@
   <div>
      <kbd>
        <br>
-       &nbsp; &nbsp;  &nbsp; &nbsp; ■ QA ■ GNU/Linux ■ Mate  &nbsp; &nbsp;  &nbsp; &nbsp;
+       &nbsp; &nbsp;  &nbsp; &nbsp; ■ QA ■ GNU/Linux ■ Python ■ GO ■ git ■ Mate  &nbsp; &nbsp;  &nbsp; &nbsp;
        <br> <br>
      </kbd>
   <div>
     <br>
 </div>
+
