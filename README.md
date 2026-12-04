@@ -1,2 +1,11 @@
 <h1 align="center"> Agustin Ovejero </h1>
 <br>
+
+<p align="center">
+ Hi, my name is Agustín Ovejero. I'm a programmer and QA engineer, constantly learning and self-taught. I enjoy drawing, drinking mate, and listening to music.
+</p>
+
+<br>
+<div align="center">
+  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExMGs0am05ZHA2MGZnN3JzN292OG1yOTNvcGR4Y2ltZGw3NnBwOTQ2ZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/JpS4iYBEqGk423iTIe/giphy.gif" width="300" alt="Sticker de Giphy" />
+</div>
