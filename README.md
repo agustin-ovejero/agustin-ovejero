@@ -25,3 +25,6 @@
     <br>
 </div>
 
+<p align="center">
+  I enjoy programming and testing. I'm currently working at Folkode and I'm open to new career opportunities.
+</p>
