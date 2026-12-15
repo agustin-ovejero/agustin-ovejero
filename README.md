@@ -1,4 +1,10 @@
-<h1 align="center"> Agustin Ovejero </h1>
+<h1 align="center">
+  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNXIzcnh5eWRwNDh6YzR2cTFjd3U4cHEwbm9pc3VuY3VidG90c2V2MCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/fHnr1WOuRqh4qwY6qB/giphy.gif" height="36" alt="Sticker" />
+  Agustin Ovejero
+  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNXIzcnh5eWRwNDh6YzR2cTFjd3U4cHEwbm9pc3VuY3VidG90c2V2MCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/fHnr1WOuRqh4qwY6qB/giphy.gif" height="36" alt="Sticker" />
+</h1>
+
+
 <br>
 
 <p align="center">
@@ -35,5 +41,5 @@
 
 | Project | Domain & Purpose | Architecture & Tech Stack | Access |
 | :---: | :---: | :---: | :---: |
-|**[Allmart](https://github.com/FolkodeGroup/allmart)* |E-Commerce Platform & Retail Management ERP|React 19, Express, Node 22, Prisma 7, Cloudflare R2, Puppeteer|[Live Demo](https://allmartbazar.com.ar)|
+|*[Allmart](https://github.com/FolkodeGroup/allmart)* |E-Commerce Platform & Retail Management ERP|React 19, Express, Node 22, Prisma 7, Cloudflare R2, Puppeteer|[Live Demo](https://allmartbazar.com.ar)|
 </div>
