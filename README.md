@@ -29,14 +29,11 @@
   I enjoy programming and testing. I'm currently working at Folkode and I'm open to new career opportunities.
 </p>
 
+<h2 align="center">Featured Production Projects</h2>
+
 <div align="center">
 
 | Project | Domain & Purpose | Architecture & Tech Stack | Access |
 | :---: | :---: | :---: | :---: |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-
+|**[Allmart](https://github.com/FolkodeGroup/allmart)* |E-Commerce Platform & Retail Management ERP|React 19, Express, Node 22, Prisma 7, Cloudflare R2, Puppeteer|[Live Demo](https://allmartbazar.com.ar)|
 </div>
