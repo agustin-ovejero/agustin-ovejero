@@ -20,7 +20,7 @@
 -->
 
 <div float="left" align="center">
-    <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZm1ha3hnMGZnd3FpdmZ5cG1rNnQ4bTB5MDR0dHA5d21reHEwaXFjciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/ZG0p0v0HzX5j4pQrVu/giphy.gif" width="300" alt="Sticker de Giphy"/>
+    <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbzZrbHdqMHU3cTNlZ3kzcXI1dmVnemI5d2ZvOHZhaDNhdWFhN2FsZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/4llly8hSBYbt6aLMqd/giphy.gif" width="300" alt="Sticker de Giphy"/>
   <div>
      <kbd>
        <br>
