@@ -1,7 +1,7 @@
 <h1 align="center">
-  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNXIzcnh5eWRwNDh6YzR2cTFjd3U4cHEwbm9pc3VuY3VidG90c2V2MCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/fHnr1WOuRqh4qwY6qB/giphy.gif" height="40" alt="Sticker" />
+  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNXIzcnh5eWRwNDh6YzR2cTFjd3U4cHEwbm9pc3VuY3VidG90c2V2MCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/fHnr1WOuRqh4qwY6qB/giphy.gif" height="50" alt="Sticker" />
   Agustin Ovejero
-  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNXIzcnh5eWRwNDh6YzR2cTFjd3U4cHEwbm9pc3VuY3VidG90c2V2MCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/fHnr1WOuRqh4qwY6qB/giphy.gif" height="40" alt="Sticker" />
+  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNXIzcnh5eWRwNDh6YzR2cTFjd3U4cHEwbm9pc3VuY3VidG90c2V2MCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/fHnr1WOuRqh4qwY6qB/giphy.gif" height="50" alt="Sticker" />
 </h1>
 
 
