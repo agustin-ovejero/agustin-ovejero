@@ -14,7 +14,7 @@
 -->
 
 <div float="left" align="center">
-    <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExMGs0am05ZHA2MGZnN3JzN292OG1yOTNvcGR4Y2ltZGw3NnBwOTQ2ZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/JpS4iYBEqGk423iTIe/giphy.gif" width="300" alt="Sticker de Giphy"/>
+    <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZm1ha3hnMGZnd3FpdmZ5cG1rNnQ4bTB5MDR0dHA5d21reHEwaXFjciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/ZG0p0v0HzX5j4pQrVu/giphy.gif" width="300" alt="Sticker de Giphy"/>
   <div>
      <kbd>
        <br>
